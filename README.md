@@ -66,21 +66,105 @@
 
 Risk Calculation provides a free, browser‑based IRB risk weight calculator for Basel IV (CRR and CRR3). Users input probability of default (PD), loss‑given‑default (LGD) and maturity to obtain risk weights, risk‑weighted assets (RWA) and the 8 % capital requirement, all calculated locally without server calls. The tool helps banks and financial institutions assess regulatory capital needs under the Internal Ratings‑Based (IRB) approach.
 
-**Areas:** Company
+**Areas:** Company · Finance · Banking · BaselIV · Risk
 
 ## Risk Calculation on APIs.io
 
 Everything profiled for Risk Calculation is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rwacalculator-io/](https://apis.io/providers/rwacalculator-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Risk Calculation Irb API](https://apis.io/apis/rwacalculator-io/rwacalculator-io-irb-api/) — The Irb API from Risk Calculation, for irb.
+- [Risk Calculation Sa API](https://apis.io/apis/rwacalculator-io/rwacalculator-io-sa-api/) — The Sa API from Risk Calculation, for sa.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Risk Calculation Agentic Access](https://apis.io/agentic-access/rwacalculator-io/rwacalculator-io-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Risk Calculation API Rules](https://apis.io/rules/rwacalculator-io/rwacalculator-io-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Risk Calculation Domain Security](https://apis.io/security/rwacalculator-io/rwacalculator-io-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://rwacalculator.io/)
+- [Documentation](https://rwacalculator.io/risk-weight-api)
+- [Getting started](https://rwacalculator.io/guides)
+- [API reference](https://rwacalculator.io/risk-weight-api)
+- [Support](https://rwacalculator.io/contact)
+- [Privacy policy](https://rwacalculator.io/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/rwacalculator-io/](https://apis.io/providers/rwacalculator-io/).
+**Kin Score 33.0** — thin · rubric 0.44.1 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 46.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 32.6 |
+| Access clarity | 8.5 |
+
+**Agent readiness 24.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 7.7** — Banking & Open Finance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rwacalculator-io/](https://apis.io/providers/rwacalculator-io/).
 
 ## How this profile is made
 
